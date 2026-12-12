@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.homeassist.maintenanceservice.security.MaintenanceServiceSecurityTest
--------------------------------------------------------------------------------
-Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.280 s -- in com.homeassist.maintenanceservice.security.MaintenanceServiceSecurityTest

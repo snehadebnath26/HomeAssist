@@ -1,6 +1,0 @@
-com/homeassist/technicianservice/security/JwtTestSupport.class
-com/homeassist/technicianservice/security/TechnicianServiceSecurityTest.class
-com/homeassist/technicianservice/service/TechnicianJobAssignmentTransactionTest.class
-com/homeassist/technicianservice/service/TechnicianServiceTest.class
-com/homeassist/technicianservice/service/TechnicianJobAssignmentServiceTest.class
-com/homeassist/technicianservice/service/TechnicianJobLifecycleServiceTest.class

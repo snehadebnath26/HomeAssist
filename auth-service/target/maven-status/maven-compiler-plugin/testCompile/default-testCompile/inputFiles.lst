@@ -1,8 +1,0 @@
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/client/InternalServiceClientTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/config/PasswordEncoderConfigurationTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/controller/AuthControllerTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/entity/AuthAccountTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/security/TechnicianActivationAuthorizerTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/service/AdminAccountBootstrapperTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/service/AuthAccountServiceTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/auth-service/src/test/java/com/homeassist/authservice/service/JwtServiceTest.java

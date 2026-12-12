@@ -1,5 +1,0 @@
-com/homeassist/apigateway/security/JwtPublicKeyLoaderTest.class
-com/homeassist/apigateway/GatewaySecurityIntegrationTest.class
-com/homeassist/apigateway/GatewayRoutesTest.class
-com/homeassist/apigateway/GatewayDownstreamUnavailableTest.class
-com/homeassist/apigateway/GatewayTestSupport.class

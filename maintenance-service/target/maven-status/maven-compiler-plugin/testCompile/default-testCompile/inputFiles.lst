@@ -1,9 +1,0 @@
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/client/TechnicianServiceClientTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/client/UserServiceClientTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/config/AuthenticatedBearerTokenInterceptorTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/controller/MaintenanceControllerTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/repository/MaintenancePriorityPersistenceTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/security/JwtTestSupport.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/security/MaintenanceServiceSecurityTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/service/MaintenanceRequestReconciliationServiceTest.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/maintenance-service/src/test/java/com/homeassist/maintenanceservice/service/MaintenanceServiceTest.java

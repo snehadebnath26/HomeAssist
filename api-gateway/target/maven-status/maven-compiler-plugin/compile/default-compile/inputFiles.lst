@@ -1,7 +1,0 @@
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/ApiGatewayApplication.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/filter/DownstreamConnectionFailureFilter.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/security/AuthenticatedIdentityHeadersFilter.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/security/GatewaySecurityConfiguration.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/security/JwtPublicKeyLoader.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/security/ReactiveJwtDecoderConfiguration.java
-/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/api-gateway/src/main/java/com/homeassist/apigateway/security/RequiredJwtClaimsValidator.java

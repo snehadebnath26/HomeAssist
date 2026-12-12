@@ -1,8 +1,0 @@
-com/homeassist/authservice/controller/AuthControllerTest.class
-com/homeassist/authservice/service/AuthAccountServiceTest.class
-com/homeassist/authservice/service/AdminAccountBootstrapperTest.class
-com/homeassist/authservice/service/JwtServiceTest.class
-com/homeassist/authservice/config/PasswordEncoderConfigurationTest.class
-com/homeassist/authservice/entity/AuthAccountTest.class
-com/homeassist/authservice/security/TechnicianActivationAuthorizerTest.class
-com/homeassist/authservice/client/InternalServiceClientTest.class

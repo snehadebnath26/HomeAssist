@@ -1,9 +1,0 @@
-com/homeassist/maintenanceservice/service/MaintenanceServiceTest.class
-com/homeassist/maintenanceservice/client/UserServiceClientTest.class
-com/homeassist/maintenanceservice/service/MaintenanceRequestReconciliationServiceTest.class
-com/homeassist/maintenanceservice/config/AuthenticatedBearerTokenInterceptorTest.class
-com/homeassist/maintenanceservice/controller/MaintenanceControllerTest.class
-com/homeassist/maintenanceservice/security/JwtTestSupport.class
-com/homeassist/maintenanceservice/client/TechnicianServiceClientTest.class
-com/homeassist/maintenanceservice/repository/MaintenancePriorityPersistenceTest.class
-com/homeassist/maintenanceservice/security/MaintenanceServiceSecurityTest.class
