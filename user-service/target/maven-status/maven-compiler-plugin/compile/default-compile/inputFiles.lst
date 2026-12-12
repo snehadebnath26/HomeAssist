@@ -1,0 +1,17 @@
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/UserServiceApplication.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/controller/UserController.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/dto/LoginRequest.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/dto/UserRequest.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/dto/UserResponse.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/entity/User.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/exception/ApiError.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/exception/BadRequestException.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/exception/GlobalExceptionHandler.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/exception/NotFoundException.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/exception/UnauthorizedException.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/repository/UserRepository.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/security/InternalServiceTokenFilter.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/security/JwtPublicKeyLoader.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/security/RequiredJwtClaimsValidator.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/security/SecurityConfiguration.java
+/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/user-service/src/main/java/com/homeassist/userservice/service/UserService.java

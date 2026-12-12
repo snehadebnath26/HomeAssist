@@ -1,0 +1,70 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "HomeAssist: Run User Service",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-lc",
+				"source \"$HOME/.homeassist/internal-secrets.sh\" && mvn -f user-service/pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "HomeAssist: Run Technician Service",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-lc",
+				"source \"$HOME/.homeassist/internal-secrets.sh\" && mvn -f technician-service/pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "HomeAssist: Run Maintenance Service",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-lc",
+				"source \"$HOME/.homeassist/internal-secrets.sh\" && mvn -f maintenance-service/pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "HomeAssist: Run Auth Service",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-lc",
+				"source \"$HOME/.homeassist/internal-secrets.sh\" && AUTH_JWT_PRIVATE_KEY_FILE=\"$HOME/.homeassist/keys/private.pem\" AUTH_JWT_PUBLIC_KEY_FILE=\"$HOME/.homeassist/keys/public.pem\" mvn -f auth-service/pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "HomeAssist: Run API Gateway",
+			"type": "shell",
+			"command": "/bin/zsh",
+			"args": [
+				"-lc",
+				"source \"$HOME/.homeassist/internal-secrets.sh\" && mvn -f api-gateway/pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "HomeAssist: Run Local Maintenance Smoke Test",
+			"type": "shell",
+			"command": "python3",
+			"args": [
+				"auth-service/scripts/local_maintenance_smoke_test.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

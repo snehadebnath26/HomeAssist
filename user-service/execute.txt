@@ -1,0 +1,59 @@
+1. brew services start mysql
+
+Terminal 1 — User Service
+
+cd "/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist"
+source "$HOME/.homeassist/internal-secrets.sh"
+mvn -f user-service/pom.xml spring-boot:run
+
+Terminal 2 — Maintenance Service
+
+cd "/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist"
+source "$HOME/.homeassist/internal-secrets.sh"
+mvn -f maintenance-service/pom.xml spring-boot:run
+
+Terminal 3 — Technician Service
+
+cd "/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist"
+source "$HOME/.homeassist/internal-secrets.sh"
+mvn -f technician-service/pom.xml spring-boot:run
+
+
+
+Terminal 4 — API Gateway
+
+cd "/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist"
+source "$HOME/.homeassist/internal-secrets.sh"
+mvn -f api-gateway/pom.xml spring-boot:run
+
+
+Terminal 5
+
+cd "/Users/snehadebnath/Desktop/Projects/Clg Project/HomeAssist/frontend"
+npm run dev
+
+Terminal 6
+
+for port in 8080 8081 8082 8083 5173; do
+  printf "Port %s: " "$port"
+  lsof -nP -iTCP:$port -sTCP:LISTEN | grep LISTEN >/dev/null && echo "RUNNING" || echo "NOT RUNNING"
+done
+
+Terminal 7
+
+mysql -u root
+SHOW DATABASES;
+
+
+
+User
+abc@example.com
+Abcd@1234
+
+Technician 
+amit@example.com
+Abcd@1234
+
+Admin
+xyz@example.com
+Abcd@1234
